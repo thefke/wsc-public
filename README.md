@@ -34,6 +34,15 @@ Secrets unter Settings, Secrets and variables, Actions:
 
 Test ohne Risiko: Actions, `Publish`, „Run workflow“ mit Modus `pruefen`. Das baut den nächsten Beitrag bei Instagram als Container, ohne ihn zu veröffentlichen.
 
+## Morgen-Posts nachfüllen
+
+Der Früh-Slot postet automatisch. Läuft die Queue aus, füllt eine Claude-Session nach dem Skill `morgen-posts-thefke` (Quelle `thomas-hefke-os/skills/`) nach: Themen aus den starken Mustern im Wochenbericht, Post-Dateien und Rendern in `wsc-web/tools/social/`, dann zwei Werkzeuge hier.
+
+- `tools/morgen_pruefen.py <captions-ordner> <slug> …`: Bücher gelesen und einmal je Post, kein Em-Dash, keine Ausrufezeichen, Caption englisch, jedes Zitat wörtlich in `books.json` oder im Vault. Braucht `../wsc-web` und `../wsc-library`.
+- `tools/morgen_vorschau.py <spec.json> <ausgabe.html>`: Vorschau aller Slides und Captions für Thomas' Freigabe, als privates Artifact. Nie ins Repo, das Repo ist öffentlich.
+
+Nach dem Ja: `tools/plan_add.py` mit `"slot": "frueh"`, `tools/queue_plan.py <ordner> … --apply`, `tools/plan_index.py`, Slugs in `plan/muster.json`.
+
 ## Wochenbericht: was Reichweite und Follower bringt
 
 `plan/insights.json` zeigt je Post Reichweite, Views, Saves, Shares und neue Follower, dazu die Auswertung je Themenmuster, Früh-Slot gegen von Hand und je Kalenderwoche (`tools/insights.py`, seit 26.11.2026). Die Seite `/studio/` auf why-so-curious.com liest sie.

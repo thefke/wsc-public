@@ -1,7 +1,19 @@
 {
- "stand": "2026-12-09T15:04:26Z",
+ "stand": "2026-12-10T05:49:05Z",
  "konto": "thefke",
  "posts": [
+  {
+   "slug": "50-sentences-2",
+   "media_id": "18120376352600502",
+   "posted_at": "2026-12-09T18:06:22Z",
+   "permalink": "https://www.instagram.com/p/DgvLwmbjmlq/"
+  },
+  {
+   "slug": "15-sales-problems",
+   "media_id": "18065257400550079",
+   "posted_at": "2026-12-09T15:49:30Z",
+   "permalink": "https://www.instagram.com/p/Dgu8GKDDiEy/"
+  },
   {
    "slug": "personal-brand",
    "media_id": "17995504014096887",
@@ -646,6 +658,12 @@
   }
  ],
  "ohne_plan": [
+  {
+   "media_id": "18610928107069156",
+   "posted_at": "2026-12-10T00:54:39Z",
+   "permalink": "https://www.instagram.com/reel/Dgv6bGpvgFU/",
+   "caption": "AI can summarize the book. It can't make you think like the "
+  },
   {
    "media_id": "18112344947628297",
    "posted_at": "2026-12-09T08:33:36Z",

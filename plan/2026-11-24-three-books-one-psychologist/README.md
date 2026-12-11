@@ -4,7 +4,7 @@ Karussell, 5 Slides. Beim Hochladen 4:5 wählen.
 
 Abend-Slot 19 bis 20 Uhr MEZ, Format-Test Story-Karussell: Text-Slides statt Bücherraster, mittwochs bis 23.12. Mo und Fr bleiben für die Formate aus dem Hotel-Dreh.
 
-Quelle: `thomas-hefke-os/knowledge/06-content/posts/`, gebaut mit `wsc-web/tools/social/story.mjs`.
+Quelle: `content-factory/content/posts/`, gebaut mit `wsc-web/tools/social/story.mjs`.
 
 ## Caption
 

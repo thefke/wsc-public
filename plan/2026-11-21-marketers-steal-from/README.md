@@ -7,7 +7,6 @@ Abend-Slot, Winkel-Post. Karussell, 10 Slides. Beim Hochladen 4:5 wählen.
 ```
 Good marketing ideas rarely start in marketing books.
 
-I work as a fractional CMO.
 These 8 books from my shelf are full of ideas worth stealing.
 
 A restaurateur on hospitality.

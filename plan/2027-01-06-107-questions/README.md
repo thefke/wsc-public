@@ -4,7 +4,7 @@ Karussell, 9 Slides. Beim Hochladen 4:5 wählen.
 
 Buchkampagne, Vorschlag zum Kampagnenstart. Termin nach dem Buchplan verschieben.
 
-Quelle: `thomas-hefke-os/knowledge/06-content/posts/`, gebaut mit `wsc-web/tools/social/story.mjs`.
+Quelle: `content-factory/content/posts/`, gebaut mit `wsc-web/tools/social/story.mjs`.
 
 ## Caption
 

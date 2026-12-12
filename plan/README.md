@@ -1,4 +1,4 @@
-# Plan: 4. Oktober 2026 bis 8. Januar 2027
+# Plan: 4. Oktober 2026 bis 9. Januar 2027
 
 Ein Post pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `caption.txt` mit Hashtags. Die README im Ordner zeigt beides direkt in der GitHub-App.
 
@@ -127,7 +127,7 @@ Ein Post pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `caption.t
 | Sa 12.12. | [50 Sentences, 50 Books, Part 3](2026-12-12-50-sentences-3/) | Karussell |
 | Sa 12.12. | [Creator business? 20 Problems, 20 Books](2026-12-12-creator-business/) | Karussell, früh, automatisch |
 | Sa 12.12. | [Books for the person who has everything](2026-12-12-gift-has-everything/) | Karussell, abends |
-| So 13.12. | [10 Books in 10 Words, Part 3](2026-12-13-10-books-10-words-3/) | Karussell |
+| So 13.12. | [10 Future Skills, 50 Books: Post 500](2026-12-13-10-future-skills/) | Karussell |
 | So 13.12. | [Learn from the Greatest: Coaches](2026-12-13-greatest-coaches/) | Karussell, abends |
 | So 13.12. | [Books that teach you to sell without being salesy](2026-12-13-sell-without-salesy/) | Karussell, früh, automatisch |
 | Mo 14.12. | [20 Negotiation Problems, 20 Books](2026-12-14-20-negotiation-problems/) | Karussell, früh, automatisch |
@@ -159,7 +159,7 @@ Ein Post pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `caption.t
 | Mi 23.12. | [Liked Steve Jobs? Read these next](2026-12-23-after-steve-jobs/) | Karussell |
 | Mi 23.12. | [“Economics is boring.” Seven books that disagree](2026-12-23-economics-boring/) | Karussell, früh, automatisch |
 | Mi 23.12. | [Learn from the Greatest: Basketball](2026-12-23-greatest-basketball/) | Karussell, abends |
-| Do 24.12. | [10 Books in 10 Words, Part 4](2026-12-24-10-books-10-words-4/) | Karussell |
+| Do 24.12. | [10 Books in 10 Words, Part 3](2026-12-24-10-books-10-words-3/) | Karussell |
 | Do 24.12. | [Advice that sounds smart. And isn't, Part 2](2026-12-24-advice-sounds-smart-2/) | Karussell, abends |
 | Do 24.12. | [“That will never work.” 10 companies did it anyway](2026-12-24-that-will-never-work/) | Karussell, früh, automatisch |
 | Fr 25.12. | [12 Career Lies You Believe](2026-12-25-12-career-lies/) | Karussell, früh, automatisch |
@@ -207,6 +207,7 @@ Ein Post pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `caption.t
 | Fr 08.01. | [20 Side Project Problems, 20 Books](2027-01-08-20-side-project-problems/) | Karussell, früh, automatisch |
 | Fr 08.01. | [$300 billion to over $3 trillion](2027-01-08-learn-it-all/) | Karussell |
 | Fr 08.01. | [Science books that read like novels](2027-01-08-science-like-novels/) | Karussell, abends |
+| Sa 09.01. | [10 Books in 10 Words, Part 4](2027-01-09-10-books-10-words-4/) | Karussell |
 
 Hinweise:
 - Karussells beim Hochladen auf 4:5 stellen.

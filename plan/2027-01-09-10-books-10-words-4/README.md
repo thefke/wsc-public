@@ -1,4 +1,4 @@
-# Do 24.12. · 10 Books in 10 Words, Part 4
+# Sa 09.01. · 10 Books in 10 Words, Part 4
 
 Karussell, 12 Slides. Beim Hochladen 4:5 wählen.
 

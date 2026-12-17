@@ -14,7 +14,8 @@ Das Seitenverhältnis muss zwischen 4:5 (hochkant) und 1,91:1 (quer) liegen,
 sonst lehnt Instagram das Bild ab. Das Skript prüft das vorher.
 
 Deutsche Captions lehnt es ab (tools/sprache.py): @thefke postet nur Englisch,
-deutsche Texte gehören auf @thomas.hefke.
+deutsche Texte gehören auf @thomas.hefke. Interne Schnipsel lehnt es ebenso ab
+(tools/intern.py), das Repo ist öffentlich.
 """
 import argparse
 import json
@@ -27,6 +28,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sprache  # noqa: E402
+import intern  # noqa: E402  interne Schnipsel gehören nicht ins öffentliche Repo
 
 REPO = Path(__file__).resolve().parent.parent
 QUEUE = REPO / 'queue'
@@ -50,7 +52,7 @@ def main():
     caption = Path(a.caption).read_text(encoding='utf-8').strip() if a.caption else a.caption_text.strip()
     if len(caption) > CAPTION_MAX:
         sys.exit(f'Caption hat {len(caption)} Zeichen, Instagram erlaubt {CAPTION_MAX}')
-    m = sprache.meldung(a.caption or 'Caption', caption)
+    m = sprache.meldung(a.caption or 'Caption', caption) or intern.meldung(a.caption or 'Caption', caption)
     if m:
         sys.exit(f'ABBRUCH {m}')
 

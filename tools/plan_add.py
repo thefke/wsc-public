@@ -16,6 +16,7 @@ from PIL import Image
 import datetime as dt
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sprache  # deutsche Captions gehören auf @thomas.hefke, nie auf @thefke
+import intern  # interne Schnipsel gehören nicht ins öffentliche Repo
 
 ROOT = Path(sys.argv[1]); P = ROOT / 'plan'
 spec = json.load(open(sys.argv[2])); APPLY = '--apply' in sys.argv
@@ -38,6 +39,7 @@ for s in spec:
     if not Path(s['src']).is_dir(): fehler.append(f"{s['src']} fehlt")
     if not Path(s['caption']).is_file(): fehler.append(f"{s['caption']} fehlt")
     elif (m := sprache.meldung(s['caption'], Path(s['caption']).read_text(encoding='utf-8'))): fehler.append(m)
+    elif (m := intern.meldung(s['caption'], Path(s['caption']).read_text(encoding='utf-8') + '\n' + s.get('title', ''))): fehler.append(m)
 if fehler:
     print('\n'.join(fehler)); sys.exit(1)
 

@@ -6,6 +6,7 @@ from pathlib import Path
 from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sprache  # deutsche Captions gehören auf @thomas.hefke, nie auf @thefke
+import intern  # interne Schnipsel gehören nicht ins öffentliche Repo
 P = Path(__file__).resolve().parent.parent / 'plan'; APPLY = '--apply' in sys.argv
 BIO = 'Books from this post: link in bio.'
 TAGS = '#bookstagram #bookrecommendations #books'  # höchstens drei Hashtags (Thomas, 18.11.2026)
@@ -13,6 +14,7 @@ DOW = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So']
 PIN = {'gift-guide': '2026-12-05', 'reading-plan-2027': '2026-12-30', 'end-of-year-reflection': '2026-12-31', 'first-week-of-january': '2027-01-01'}
 spec = json.load(open(sys.argv[1]))
 fehler = [m for s in spec if (m := sprache.meldung(s['caption'], Path(s['caption']).read_text(encoding='utf-8')))]
+fehler += [m for s in spec if (m := intern.meldung(s['caption'], Path(s['caption']).read_text(encoding='utf-8') + '\n' + s.get('title', '')))]
 if fehler: print('\n'.join(f'ABBRUCH {m}' for m in fehler)); sys.exit(1)
 start = min(s['date'] for s in spec)
 lab = lambda d: f'{DOW[d.weekday()]} {d:%d.%m.}'

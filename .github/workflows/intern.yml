@@ -1,0 +1,28 @@
+# Prüft bei jedem Push und Pull Request, ob interne Schnipsel im öffentlichen Repo landen:
+# Namen privater Repos, Claude-Links, Dateinamen vom Handy, Schlüssel, Finanzbegriffe.
+# Regeln: tools/intern.py (Ja von Thomas, 17.12.2026). Ein Fund lässt den Lauf scheitern,
+# GitHub mailt dann an Thomas. Die Ausgabe nennt nur Datei, Zeile und Art.
+# Kostet nichts: Actions-Minuten sind bei öffentlichen Repos frei.
+# Commits der Workflows Publish, Insights und Live lösen ihn nicht aus (GITHUB_TOKEN).
+name: Intern
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tests
+        run: python3 tools/test_intern.py
+
+      - name: Bestand prüfen
+        run: python3 tools/intern.py

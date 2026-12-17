@@ -10,7 +10,7 @@ caption.txt und "images" mit den Pfaden der Slides in plan/. Die Bilder werden
 nicht kopiert, publish.py lädt sie über raw.githubusercontent.com.
 
 Uhrzeit: feste Zeit je Wochentag im Fenster 07:30 bis 09:30 Berliner Zeit (ZEITEN,
-Thomas, 23.11.2026). Je Wochentag startet eine geplante Aufgabe in Claude den Workflow
+Thomas, 23.11.2026). Je Wochentag startet eine geplante Funktion der Website den Workflow
 Publish eine Minute danach. Früh-Slot nach Option C vom 19.11.2026: früh automatisch
 ohne Musik, mittags und abends von Hand mit Musik.
 
@@ -40,7 +40,8 @@ CAPTION_MAX, TAGS_MAX, BILDER_MAX = 2200, 30, 20
 
 # Feste Uhrzeit je Wochentag (Thomas, 23.11.2026): Mo bis So. Der Zeitplan von GitHub ist
 # unzuverlässig (Läufe nur alle 6 bis 9 Stunden), deshalb startet je Wochentag eine geplante
-# Aufgabe in Claude den Workflow Publish zur selben Uhrzeit plus eine Minute.
+# Funktion der Website den Workflow Publish zur selben Uhrzeit plus eine Minute. Ändert sich hier
+# eine Zeit, auch die Zeiten der Funktion (SLOTS) ändern.
 ZEITEN = {0: time(8, 10), 1: time(7, 45), 2: time(8, 25), 3: time(7, 35), 4: time(7, 55), 5: time(8, 40), 6: time(9, 5)}
 
 

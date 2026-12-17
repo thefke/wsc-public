@@ -36,9 +36,9 @@ Test ohne Risiko: Actions, `Publish`, „Run workflow“ mit Modus `pruefen`. Da
 
 ## Morgen-Posts nachfüllen
 
-Der Früh-Slot postet automatisch. Läuft die Queue aus, füllt eine Claude-Session nach dem Skill `morgen-posts-thefke` (Quelle `thomas-hefke-os/skills/`) nach: Themen aus den starken Mustern im Wochenbericht, Post-Dateien und Rendern in `wsc-web/tools/social/`, dann zwei Werkzeuge hier.
+Der Früh-Slot postet automatisch. Läuft die Queue aus, füllt eine Claude-Session nach dem Skill `morgen-posts-thefke` nach: Themen aus den starken Mustern im Wochenbericht, Post-Dateien und Rendern unter `tools/social/` im Website-Repo, dann zwei Werkzeuge hier.
 
-- `tools/morgen_pruefen.py <captions-ordner> <slug> …`: Bücher gelesen und einmal je Post, kein Em-Dash, keine Ausrufezeichen, Caption englisch, jedes Zitat wörtlich in `books.json` oder im Vault. Braucht `../wsc-web` und `../wsc-library`.
+- `tools/morgen_pruefen.py <captions-ordner> <slug> …`: Bücher gelesen und einmal je Post, kein Em-Dash, keine Ausrufezeichen, Caption englisch, jedes Zitat wörtlich in `books.json` oder im Vault. Braucht die beiden Geschwister-Repos mit Post-Dateien und Vault, Pfade oben in `tools/morgen_pruefen.py`.
 - `tools/morgen_vorschau.py <spec.json> <ausgabe.html>`: Vorschau aller Slides und Captions für Thomas' Freigabe, als privates Artifact. Nie ins Repo, das Repo ist öffentlich.
 
 Nach dem Ja: `tools/plan_add.py` mit `"slot": "frueh"`, `tools/queue_plan.py <ordner> … --apply`, `tools/plan_index.py`, Slugs in `plan/muster.json`.

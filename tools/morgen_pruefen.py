@@ -1,11 +1,11 @@
-"""Prüft neue Morgen-Posts vor der Freigabe (Skill morgen-posts-thefke in thomas-hefke-os).
+"""Prüft neue Morgen-Posts vor der Freigabe (Skill morgen-posts-thefke).
 
 Aufruf aus dem Repo-Root von wsc-public:
     python3 tools/morgen_pruefen.py <captions-ordner> slug1 slug2 ...
 
-Erwartet die Geschwister-Repos ../wsc-web (Post-Dateien, books.json) und
-../wsc-library (Vault). Je Slug:
-- Post-Datei ../wsc-web/tools/social/posts/<slug>.json: jedes Buch gelesen
+Erwartet zwei Geschwister-Repos neben diesem: WEB (Post-Dateien, books.json)
+und VAULT (Buchnotizen), Pfade unten. Je Slug:
+- Post-Datei WEB/tools/social/posts/<slug>.json: jedes Buch gelesen
   (hero, read, reading) mit Cover, wie lib.mjs es auswählt, keins doppelt,
   kein Em-Dash
 - Caption <captions-ordner>/<slug>.md: ohne Hashtags und ohne Bio-Zeile
@@ -27,8 +27,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sprache  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
-WEB = REPO.parent / 'wsc-web'
-VAULT = REPO.parent / 'wsc-library'
+WEB = REPO.parent / 'wsc-web'  # intern: ok, Werkzeug braucht den Pfad
+VAULT = REPO.parent / 'wsc-library'  # intern: ok, Werkzeug braucht den Pfad
 READ = {'hero', 'read', 'reading'}
 
 

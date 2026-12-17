@@ -188,7 +188,7 @@ def main():
             reel = m.get('media_product_type') == 'REELS'
             muster = muster_von(slug, regeln['zuordnung']) or 'offen'
             if reel and muster != 'reel':
-                muster = 'reel-fabrik'  # Reels aus content-factory tragen oft die Caption eines Karussells
+                muster = 'reel-fabrik'  # Reels ohne Plan-Ordner tragen oft die Caption eines Karussells
             zeit = datetime.strptime(m['timestamp'], '%Y-%m-%dT%H:%M:%S%z')
             lokal = zeit.astimezone(BERLIN)
             posts.append({

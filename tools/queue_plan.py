@@ -10,14 +10,14 @@ caption.txt und "images" mit den Pfaden der Slides in plan/. Die Bilder werden
 nicht kopiert, publish.py lädt sie über raw.githubusercontent.com.
 
 Uhrzeit: feste Zeit je Wochentag im Fenster 07:30 bis 09:30 Berliner Zeit (ZEITEN,
-Thomas, 23.11.2026). Je Wochentag startet eine geplante Aufgabe in Claude den Workflow
+Thomas, 23.11.2026). Je Wochentag startet eine geplante Funktion der Website den Workflow
 Publish eine Minute danach. Früh-Slot nach Option C vom 19.11.2026: früh automatisch
 ohne Musik, mittags und abends von Hand mit Musik.
 
 Prüft vor dem Anlegen: Slides vorhanden, höchstens 20, JPEG, Seitenverhältnis
 zwischen 4:5 und 1,91:1, Caption höchstens 2.200 Zeichen und 30 Hashtags,
 Ordner noch nicht in queue/ oder posted/, Caption englisch (tools/sprache.py,
-deutsche Texte gehören auf @thomas.hefke).
+deutsche Texte gehören auf @thomas.hefke), keine internen Schnipsel (tools/intern.py).
 """
 import json
 import re
@@ -30,6 +30,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sprache  # noqa: E402
+import intern  # noqa: E402  interne Schnipsel gehören nicht ins öffentliche Repo
 
 REPO = Path(__file__).resolve().parent.parent
 PLAN, QUEUE, POSTED = REPO / 'plan', REPO / 'queue', REPO / 'posted'
@@ -39,7 +40,8 @@ CAPTION_MAX, TAGS_MAX, BILDER_MAX = 2200, 30, 20
 
 # Feste Uhrzeit je Wochentag (Thomas, 23.11.2026): Mo bis So. Der Zeitplan von GitHub ist
 # unzuverlässig (Läufe nur alle 6 bis 9 Stunden), deshalb startet je Wochentag eine geplante
-# Aufgabe in Claude den Workflow Publish zur selben Uhrzeit plus eine Minute.
+# Funktion der Website den Workflow Publish zur selben Uhrzeit plus eine Minute. Ändert sich hier
+# eine Zeit, auch die Zeiten der Funktion (SLOTS) ändern.
 ZEITEN = {0: time(8, 10), 1: time(7, 45), 2: time(8, 25), 3: time(7, 35), 4: time(7, 55), 5: time(8, 40), 6: time(9, 5)}
 
 
@@ -66,7 +68,7 @@ def pruefen(ordner: Path) -> tuple[list[str], str]:
         raise ValueError(f'{ordner.name}: Caption {len(cap)} Zeichen')
     if len(re.findall(r'(?<!\w)#\w+', cap)) > TAGS_MAX:
         raise ValueError(f'{ordner.name}: mehr als {TAGS_MAX} Hashtags')
-    m = sprache.meldung(f'plan/{ordner.name}/caption.txt', cap)
+    m = sprache.meldung(f'plan/{ordner.name}/caption.txt', cap) or intern.meldung(f'plan/{ordner.name}/caption.txt', cap)
     if m:
         raise ValueError(m)
     return [s.relative_to(REPO).as_posix() for s in slides], cap

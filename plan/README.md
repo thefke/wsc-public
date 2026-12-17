@@ -1,6 +1,6 @@
 # Plan: 4. Oktober 2026 bis 9. Januar 2027
 
-Ein Post pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `caption.txt` mit Hashtags. Die README im Ordner zeigt beides direkt in der GitHub-App.
+Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `caption.txt` mit Hashtags. Die README im Ordner zeigt beides direkt in der GitHub-App.
 
 | Tag | Post | Format |
 |---|---|---|
@@ -210,32 +210,14 @@ Ein Post pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `caption.t
 | Sa 09.01. | [10 Books in 10 Words, Part 4](2027-01-09-10-books-10-words-4/) | Karussell |
 
 Hinweise:
+- Dieses Repo ist öffentlich. Hier stehen nur der Plan, der Ablauf und Regeln für neue Posts. Entscheidungen, Tests und Auswertungen zum Plan liegen nicht hier, Quellenzeilen in den Ordnern nennen nur Werkzeuge. `tools/intern.py` prüft das vor jedem Push.
 - Karussells beim Hochladen auf 4:5 stellen.
-- Ab 11.10. gemischt: Nummern-Posts und Winkel-Posts im Wechsel, gleiche Reihen mit Abstand. Auswertung nach 4 Wochen, am 08.11.
-- Ab 14.10. jeden dritten Tag ein Einzelbild (Kassenbon, Klebezettel, Konfigurator), 9 Stück bis 07.11. Der Rest rückt nach, Jahresende-Posts jetzt 30.12. bis 01.01.
-- Seit 10.10. keine Reels mehr. Das Reel vom 06.10. kam auf 886 Aufrufe, die Karussells davor auf 7.345 und 9.219.
-- Hook-Test ab 22.10.: Slide 1 spricht das Problem an, statt den Inhalt anzukündigen. 22.10. POV, 24.10. „If you…“, 25.10. Leser-Zitat. Vergleich mit den Posts davor bei der Auswertung am 08.11.
-- Ab 26.10. zwei Money-Posts statt der Klebezettel (die bekamen 2 Shares). Gebaut für Shares an einen bestimmten Freund, Outro „Send this to…“.
-- Neue Mitmach-Formate: 30.10. Follow the Line, 01.11. Guess the Book (Serie, jede Woche ein Cover). Problem-Hooks und „Send this to…“ im Outro für alle Karussells bis 08.11.
-- Ab 25.10. zwei Slots: tagsüber 15 bis 16 Uhr MESZ das Karussell als Basis, Mo, Mi und Fr 19 bis 20 Uhr ein Format-Test (Video-Karussell, Mitmach-Formate, Einzelbilder, ab 11.11. Formate aus dem Hotel-Dreh). Ziel: bis Jahresende je Format 4 bis 6 Datenpunkte.
-- Ab 11.11. mittwochs abends Story-Karussells (Text-Slides, `wsc-web/tools/social/story.mjs`), sieben Stück bis 23.12. Kamen am 01.11.2026 aus der Content Pipeline von Thomas Hefke, die seitdem nur noch LinkedIn und Instagram DE zeigt. Mo und Fr abends bleiben für die Formate aus dem Hotel-Dreh. 04., 06. und 08.01.2027: drei Posts der Buchkampagne als Vorschlag zum Kampagnenstart.
-- Mo 09.11. abends: Geständnis-Reel aus dem Hotel-Dreh (IMG_3001), Test, weil Reels seit 10.10. pausiert sind. Ohne Ton, Sound in der App.
-- Auswertung 16.11. (erste aus der Graph API, `content-factory/content/insights/2026-11-16-auswertung.md`), Entscheidungen Thomas am selben Tag:
-  - Winkel-Posts mit eigenem Blick vorziehen. „Books that sound boring. They aren't“ und „Books that changed how I think“ holten je rund 1 Follow je 100 Views, zehnmal so viel wie der Median, und zusammen mit „22 AI Problems“ gut die Hälfte aller Follows der letzten 35 Tage (351 von 663).
-  - Saves je 100 Views sind der Frühindikator für Follows (Korrelation 0,86 über 28 Posts). Vor Ablauf von 7 Tagen auf Saves schauen, nicht auf Views.
-  - Mitmach-Formate gestoppt: Follow the Line und Guess the Book bekamen 0 Follows und fast keine Saves. Keine neuen Posts dieser Art.
-  - Reels bleiben pausiert: Die vier Reels seit 06.11. kamen zusammen auf 6.784 Views und 2 Sends, ein Karussell im Median auf 3.657 Views.
-  - Gepostet wird seit 09.11. meist zweimal am Tag, 2 bis 6 Tage nach dem Plandatum.
-- Ab 16.11.: zwei Karussells am Tag (Entscheidung Thomas 16.11.2026), ersetzt die Slots „tagsüber plus Format-Test Mo, Mi, Fr“. Erster Post bis 13 Uhr, zweiter ab 18 Uhr. Abends ein Winkel-Post, solange welche da sind (README im Ordner: „Abend-Slot, Winkel-Post“). Pick a Number ist raus (Mitmach-Format). Fest bleiben Gift Guide (05.12.), Jahresende (30.12. bis 01.01.) und die Buchkampagne (04., 06., 08.01.).
-- Der Plan reicht damit bis Do 10.12. Für 11. bis 29.12. und die freien Slots im Januar fehlen rund 45 Karussells, also 14 neue je Woche ab sofort.
-- Nachschub ab 10.12. (Vorschlag 16.11., bestätigt Thomas 18.11.): 53 Slots bis 08.01. mit sechs gewählten Themen, drei Geschenklisten (12., 19., 26.12.) und Fortsetzungen der Reihen. Tabelle und Buchlisten im Chat vom 16.11., Session https://claude.ai/code/session_012MyTsSKr7TZLj9k5zoRET1. „How 10 companies almost died“ läuft als „10 companies. How they handled failure“, weil der Vault die Beinahe-Pleite nur bei vier Firmen belegt.
-- Stand 19.11.: Plan bis Fr 08.01. voll, beide Slots. Leer nur So 20.12. abends („My 10 best books of 2026“, wartet auf Thomas' Titel). „How They Really Work, Part 3“ (07.01.) nur, wenn Part 2 (11.12.) gut läuft, sonst tauschen. Part 3 hat 14 Firmen, mehr gibt der Vault mit Beleg nicht her. „My 10 best books of 2026“ (20.12.) wartet auf zehn Titel von Thomas, für 2026 gibt es weder im Vault noch in books.json ein Lesedatum.
-- Ab 18.11.: höchstens drei Hashtags je Post (Thomas, 18.11.2026). Standard `#bookstagram #bookrecommendations #books`, Story-Karussells behalten ihre ersten drei. Umgestellt in allen Plan-Posts, die laut live.json noch nicht gepostet sind, und in `tools/plan_insert.py`. Gepostete Posts bleiben, wie sie sind.
-- Ab Mo 23.11.: drei Karussells am Tag (Thomas, 19.11.2026, Option C). Früh-Slot automatisch ohne Musik (`queue/`, `tools/publish.py`), feste Uhrzeit je Wochentag seit 23.11.: Mo 08:10, Di 07:45, Mi 08:25, Do 07:35, Fr 07:55, Sa 08:40, So 09:05. Je Wochentag startet eine geplante Aufgabe in Claude den Workflow Publish eine Minute danach, GitHub holt um 13:07 nach, falls eine ausfällt (der Zeitplan von GitHub lief statt stündlich nur alle 6 bis 9 Stunden). Mittag und Abend postet Thomas von Hand mit der empfohlenen lizenzfreien Musik. Die Audio API hängt Musik nur an Reels und nur mit Facebook-Login, nicht an Karussells (Meta-Doku geprüft 19.11.2026). Neue Früh-Posts: `tools/plan_add.py` mit Slot `frueh`, dann `tools/queue_plan.py --slot frueh --apply`. Nach zwei Wochen Views und Saves der Früh-Posts gegen die von Hand vergleichen. Die Uhrzeit unterscheidet sich mit, die Zahl ist also ein Richtwert.
-- Ich-Aussagen in Captions (Thomas, 19.11.2026): erlaubt, wenn sie wahr und belegt sind, etwa „I'm in my first year on my own“ (selbstständig seit Juli 2026, thomas-hefke-os CLAUDE.md). Nichts erfinden, keine Geschichten über Thomas ohne Quelle.
-- Trial Reels (Trial-Session, `content-factory/varianten/thefke/README.md`): Zehn Zitate aus 50 Sentences (21.11.), 25 Sentences Your Boss Should Read (28.11.) und 25 Sentences About Money (05.12.) laufen vorher als Trial Reels, nur für Nicht-Follower. Diese drei Karussells nicht verschieben.
-- 19.11.: Autoren nach Hinweis Thomas angepasst (Criado Perez ohne Akzent, Mitautoren bei Noise, Freakonomics, It Doesn't Have to Be Crazy at Work, Never Split the Difference, American Prometheus, Adam Grant ohne „M.“). 30 noch nicht gepostete Plan-Posts neu gerendert, nur die Autorenzeilen haben sich geändert.
-- Eingefügt wurde mit einem Session-Skript ohne Verschieben. `tools/plan_insert.py` kennt nur einen Post pro Tag, rückt alles nach und verliert „abends“ in der Tabelle.
-- 26.11.: Früh-Slot nach Themenmuster getauscht (Thomas, 26.11.2026, Auswertung `plan/insights.json`). Zahlenlisten, Vorurteil-Posts und Insider-Storys bringen je 1.000 Erreichte 7 neue Follower, After X und Gefühlslagen 1 bis 2. Getauscht, Datum bleibt: 28.11. 25 Sentences Your Boss Should Read statt Liked Extreme Ownership (die geht auf Mittag), 01.12. Reading Ladders 3 statt Turning 40 (Mittag), 10.12. Sound Boring 2 statt Liked Show Your Work (Abend), 11.12. How They Really Work 2 statt Raise Your Prices (Mittag). Die Trial-Reel-Karussells bleiben an ihrem Tag.
 - `plan/` wird nie automatisch gepostet. Automatisch geht nur, was in `queue/` liegt.
-- 14.12.: Entscheidungen aus der Auswertung vom 11.12.2026 (Thomas, 14.12.2026, „Defaults annehmen“, Bericht `content-factory/content/insights/2026-12-11-auswertung.md`). Bis zur Auswertung am 25.12. kommt kein neues Karussell zu Kindern oder Elternzeit in den Plan: Unter fünf solchen Karussells brachten drei keinen einzigen Follow. Listen mit gemischten Empfängern wie „No gift yet?“ (19.12.) sind nicht betroffen. Nächste Bookstagram-Session: prüfen, ob „22 marketing problems“ (25.11., 187 Follows) oben im Profil angeheftet ist. Hintergrund: „Federer smashed rackets“ (04.12.) lief auf 3,1 × Median, brachte aber nur 0,13 Follows je 100 Views, also liegt es eher am Profil als am Thema.
+- Drei Slots am Tag seit 23.11.2026: früh automatisch ohne Musik (`queue/`, `tools/publish.py`), mittags bis 13 Uhr und abends ab 18 Uhr von Hand mit Musik. Feste Uhrzeit des Früh-Slots je Wochentag: Mo 08:10, Di 07:45, Mi 08:25, Do 07:35, Fr 07:55, Sa 08:40, So 09:05. Den Workflow `Publish` startet seit 13.12.2026 eine geplante Funktion der Website eine Minute nach dem Slot, GitHub holt um 13:07 nach. Neue Früh-Posts: `tools/plan_add.py` mit Slot `frueh`, dann `tools/queue_plan.py --slot frueh --apply`.
+- Mehrere Posts am Tag fügt `tools/plan_add.py` ein. `tools/plan_insert.py` kennt nur einen Post pro Tag, rückt alles nach und verliert „abends“ in der Tabelle.
+- Fest bleiben Gift Guide (05.12.), Jahresende (30.12. bis 01.01.) und die Buchkampagne (04., 06., 08.01.).
+
+Regeln für neue Posts:
+- Höchstens drei Hashtags je Post, Standard `#bookstagram #bookrecommendations #books` (seit 18.11.2026). Story-Karussells behalten ihre ersten drei. Gepostete Posts bleiben, wie sie sind.
+- Ich-Aussagen in Captions nur, wenn sie wahr und belegt sind. Nichts erfinden, keine Geschichten über Thomas ohne Quelle.
+- Bis zur Auswertung am 25.12.2026 kommt kein neues Karussell zu Kindern oder Elternzeit in den Plan. Listen mit gemischten Empfängern sind nicht betroffen.

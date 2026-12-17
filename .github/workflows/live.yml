@@ -2,7 +2,7 @@
 # Die Bio-Link-Seite /en/ig/ auf why-so-curious.com liest die Datei. Skript und Regeln: tools/live.py.
 #
 # Braucht das Secret META_TOKEN: das Systemnutzer-Token aus dem Meta Business Manager
-# (App content-factory, Rechte instagram_basic und pages_show_list). Ohne Secret endet der Lauf
+# (Meta-App mit den Rechten instagram_basic und pages_show_list). Ohne Secret endet der Lauf
 # mit einem Hinweis, die Datei bleibt dann auf dem letzten Stand.
 name: Live
 

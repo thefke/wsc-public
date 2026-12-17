@@ -1,4 +1,4 @@
-"""Baut die Vorschau-Seite neuer Morgen-Posts zur Freigabe (Skill morgen-posts-thefke in thomas-hefke-os).
+"""Baut die Vorschau-Seite neuer Morgen-Posts zur Freigabe (Skill morgen-posts-thefke).
 Aufruf aus dem Repo-Root: python3 tools/morgen_vorschau.py <spec.json> <ausgabe.html>
 
 spec.json ist dieselbe Datei wie für tools/plan_add.py, je Eintrag zusätzlich

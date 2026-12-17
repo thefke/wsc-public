@@ -208,6 +208,7 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Fr 08.01. | [$300 billion to over $3 trillion](2027-01-08-learn-it-all/) | Karussell |
 | Fr 08.01. | [Science books that read like novels](2027-01-08-science-like-novels/) | Karussell, abends |
 | Sa 09.01. | [10 Books in 10 Words, Part 4](2027-01-09-10-books-10-words-4/) | Karussell |
+| Di 12.01. | [20 Marketing Traps, 20 Books](2027-01-12-20-marketing-traps/) | Karussell, früh, automatisch |
 
 Hinweise:
 - Dieses Repo ist öffentlich. Hier stehen nur der Plan, der Ablauf und Regeln für neue Posts. Entscheidungen, Tests und Auswertungen zum Plan liegen nicht hier, Quellenzeilen in den Ordnern nennen nur Werkzeuge. `tools/intern.py` prüft das vor jedem Push.

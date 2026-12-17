@@ -149,6 +149,7 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Sa 19.12. | [How investors really decide: 8 rules](2026-12-19-how-investors-decide/) | Karussell, früh, automatisch |
 | Sa 19.12. | [20 Truths That Hurt, Part 2](2026-12-19-truths-that-hurt-2/) | Karussell |
 | So 20.12. | [20 Stress Problems, 20 Books](2026-12-20-20-stress-problems/) | Karussell, früh, automatisch |
+| So 20.12. | [3 of 4 Followers Are Men. So I Asked Women.](2026-12-20-asked-the-women/) | Karussell, abends |
 | So 20.12. | [One Problem for Every Age, Part 2](2026-12-20-one-problem-per-age-2/) | Karussell |
 | Mo 21.12. | [20 Creative Problems, 20 Books](2026-12-21-20-creative-problems/) | Karussell |
 | Mo 21.12. | [“History has nothing to do with my job.” Seven books](2026-12-21-history-and-your-job/) | Karussell, früh, automatisch |

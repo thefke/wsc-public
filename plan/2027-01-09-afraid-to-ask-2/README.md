@@ -1,4 +1,4 @@
-# Di 29.12. · Afraid to Ask? 20 Questions, Part 2
+# Sa 09.01. · Afraid to Ask? 20 Questions, Part 2
 
 Karussell, 4 Slides. Beim Hochladen 4:5 wählen.
 

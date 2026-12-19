@@ -176,8 +176,8 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Mo 28.12. | [Liked Can't Hurt Me? Read these next](2026-12-28-after-cant-hurt-me/) | Karussell, abends |
 | Mo 28.12. | [“Marketing is just manipulation.” Seven books that disagree](2026-12-28-marketing-manipulation/) | Karussell, früh, automatisch |
 | Di 29.12. | [20 Team Problems, 20 Books](2026-12-29-20-team-problems/) | Karussell, früh, automatisch |
-| Di 29.12. | [Afraid to Ask? 20 Questions, Part 2](2026-12-29-afraid-to-ask-2/) | Karussell |
 | Di 29.12. | [Books that changed how I think, Part 2](2026-12-29-changed-how-i-think-2/) | Karussell, abends |
+| Di 29.12. | [Your year in 10 prompts.](2026-12-29-year-review-prompts/) | Karussell |
 | Mi 30.12. | [20 CEOs. One rule each](2026-12-30-ceo-rules/) | Karussell, früh, automatisch |
 | Mi 30.12. | [Old books that are still right, Part 2](2026-12-30-old-ideas-still-right-2/) | Karussell, abends |
 | Mi 30.12. | [Your 2027 Reading Plan](2026-12-30-reading-plan-2027/) | Karussell |
@@ -209,6 +209,7 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Fr 08.01. | [$300 billion to over $3 trillion](2027-01-08-learn-it-all/) | Karussell |
 | Fr 08.01. | [Science books that read like novels](2027-01-08-science-like-novels/) | Karussell, abends |
 | Sa 09.01. | [10 Books in 10 Words, Part 4](2027-01-09-10-books-10-words-4/) | Karussell |
+| Sa 09.01. | [Afraid to Ask? 20 Questions, Part 2](2027-01-09-afraid-to-ask-2/) | Karussell |
 | Di 12.01. | [20 Marketing Traps, 20 Books](2027-01-12-20-marketing-traps/) | Karussell, früh, automatisch |
 
 Hinweise:

@@ -1,5 +1,7 @@
 # Mi 06.01. · 107 questions an hour
 
+Musik: ja (Titel beim Posten hier eintragen).
+
 Karussell, 9 Slides. Beim Hochladen 4:5 wählen.
 
 Buchkampagne, Vorschlag zum Kampagnenstart. Termin nach dem Buchplan verschieben.

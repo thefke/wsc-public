@@ -1,5 +1,7 @@
 # Fr 08.01. · $300 billion to over $3 trillion
 
+Musik: ja (Titel beim Posten hier eintragen).
+
 Karussell, 10 Slides. Beim Hochladen 4:5 wählen.
 
 Buchkampagne, Vorschlag zum Kampagnenstart. Termin nach dem Buchplan verschieben.

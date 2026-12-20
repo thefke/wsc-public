@@ -152,10 +152,10 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | So 20.12. | [3 of 4 Followers Are Men. So I Asked Women.](2026-12-20-asked-the-women/) | Karussell, abends |
 | So 20.12. | [One Problem for Every Age, Part 2](2026-12-20-one-problem-per-age-2/) | Karussell |
 | Mo 21.12. | [20 Creative Problems, 20 Books](2026-12-21-20-creative-problems/) | Karussell |
+| Mo 21.12. | [20 Product Problems, 20 Books](2026-12-21-20-product-problems/) | Karussell, abends |
 | Mo 21.12. | [“History has nothing to do with my job.” Seven books](2026-12-21-history-and-your-job/) | Karussell, früh, automatisch |
-| Mo 21.12. | [The longest night of the year. Read one of these](2026-12-21-longest-night/) | Karussell, abends |
+| Di 22.12. | [20 Consultant Problems, 20 Books](2026-12-22-20-consultant-problems/) | Karussell, abends |
 | Di 22.12. | [20 Thinking Errors, 20 Books](2026-12-22-20-thinking-errors/) | Karussell, früh, automatisch |
-| Di 22.12. | [Christmas with family? Read one first](2026-12-22-christmas-family/) | Karussell, abends |
 | Di 22.12. | [Learn from the Greatest: Explorers](2026-12-22-greatest-explorers/) | Karussell |
 | Mi 23.12. | [Liked Steve Jobs? Read these next](2026-12-23-after-steve-jobs/) | Karussell |
 | Mi 23.12. | [“Economics is boring.” Seven books that disagree](2026-12-23-economics-boring/) | Karussell, früh, automatisch |
@@ -164,14 +164,14 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Do 24.12. | [Advice that sounds smart. And isn't, Part 2](2026-12-24-advice-sounds-smart-2/) | Karussell, abends |
 | Do 24.12. | [“That will never work.” 10 companies did it anyway](2026-12-24-that-will-never-work/) | Karussell, früh, automatisch |
 | Fr 25.12. | [12 Career Lies You Believe](2026-12-25-12-career-lies/) | Karussell, früh, automatisch |
+| Fr 25.12. | [20 Writer Problems, 20 Books](2026-12-25-20-writer-problems/) | Karussell, abends |
 | Fr 25.12. | [25 Sentences About Courage](2026-12-25-25-sentences-courage/) | Karussell |
-| Fr 25.12. | [Business books that are secretly about life](2026-12-25-business-books-about-life/) | Karussell, abends |
-| Sa 26.12. | [20 Health Problems, 20 Books](2026-12-26-20-health-problems/) | Karussell |
+| Sa 26.12. | [20 Design Problems, 20 Books](2026-12-26-20-designer-problems/) | Karussell, früh, automatisch |
+| Sa 26.12. | [20 Hiring Problems, 20 Books](2026-12-26-20-hiring-problems/) | Karussell |
 | Sa 26.12. | [Got a gift card? Buy the classics everyone quotes](2026-12-26-gift-card-classics/) | Karussell, abends |
-| Sa 26.12. | [“Memoirs are just bragging.” Read these seven](2026-12-26-memoirs-bragging/) | Karussell, früh, automatisch |
+| So 27.12. | [20 Remote Work Problems, 20 Books](2026-12-27-20-remote-work-problems/) | Karussell, abends |
 | So 27.12. | [50 Sentences, 50 Books, Part 4](2026-12-27-50-sentences-4/) | Karussell |
 | So 27.12. | [Inside the lab: 7 scientists](2026-12-27-inside-the-lab/) | Karussell, früh, automatisch |
-| So 27.12. | [Books for the quiet days between Christmas and New Year](2026-12-27-quiet-days/) | Karussell, abends |
 | Mo 28.12. | [40 Lessons Before 40](2026-12-28-40-lessons-before-40/) | Karussell |
 | Mo 28.12. | [Liked Can't Hurt Me? Read these next](2026-12-28-after-cant-hurt-me/) | Karussell, abends |
 | Mo 28.12. | [“Marketing is just manipulation.” Seven books that disagree](2026-12-28-marketing-manipulation/) | Karussell, früh, automatisch |
@@ -190,27 +190,27 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Sa 02.01. | [First day back at work? Read one first](2027-01-02-first-day-back/) | Karussell, abends |
 | Sa 02.01. | [10 teams: 5 that worked, 5 that broke](2027-01-02-inside-the-teams/) | Karussell, früh, automatisch |
 | Sa 02.01. | [January excuses, 20 books](2027-01-02-january-excuses/) | Karussell |
+| So 03.01. | [20 Data Problems, 20 Books](2027-01-03-20-data-problems/) | Karussell, abends |
 | So 03.01. | [20 Learning Problems, 20 Books](2027-01-03-20-learning-problems/) | Karussell, früh, automatisch |
 | So 03.01. | [Career reset? 20 Problems, 20 Books](2027-01-03-career-reset/) | Karussell |
-| So 03.01. | [Books for people who hate New Year's resolutions](2027-01-03-hate-resolutions/) | Karussell, abends |
-| Mo 04.01. | [Liked Meditations? Read these next](2027-01-04-after-meditations/) | Karussell, abends |
 | Mo 04.01. | [Forty minutes of nodding](2027-01-04-forty-minutes-of-nodding/) | Karussell |
 | Mo 04.01. | [“That book is way too long.” Seven worth every page](2027-01-04-long-books-worth-it/) | Karussell, früh, automatisch |
 | Di 05.01. | [20 Presentation Problems, 20 Books](2027-01-05-20-presentation-problems/) | Karussell, früh, automatisch |
-| Di 05.01. | [Reading Ladders, Part 5](2027-01-05-reading-ladders-5/) | Karussell |
 | Di 05.01. | [Books that sound boring. They aren't, Part 3](2027-01-05-sound-boring-arent-3/) | Karussell, abends |
 | Mi 06.01. | [107 questions an hour](2027-01-06-107-questions/) | Karussell |
-| Mi 06.01. | [The shelf of a first-time manager](2027-01-06-first-time-manager-shelf/) | Karussell, abends |
 | Mi 06.01. | [Spies. Soldiers. Negotiators. What they know about your job](2027-01-06-spies-soldiers-work/) | Karussell, früh, automatisch |
 | Do 07.01. | [20 Strategy Problems, 20 Books](2027-01-07-20-strategy-problems/) | Karussell, früh, automatisch |
-| Do 07.01. | [How They Really Work: 14 More Companies](2027-01-07-inside-the-companies-3/) | Karussell |
 | Do 07.01. | [Books for people who read one book a year](2027-01-07-one-book-a-year/) | Karussell, abends |
 | Fr 08.01. | [20 Side Project Problems, 20 Books](2027-01-08-20-side-project-problems/) | Karussell, früh, automatisch |
 | Fr 08.01. | [$300 billion to over $3 trillion](2027-01-08-learn-it-all/) | Karussell |
-| Fr 08.01. | [Science books that read like novels](2027-01-08-science-like-novels/) | Karussell, abends |
 | Sa 09.01. | [10 Books in 10 Words, Part 4](2027-01-09-10-books-10-words-4/) | Karussell |
 | Sa 09.01. | [Afraid to Ask? 20 Questions, Part 2](2027-01-09-afraid-to-ask-2/) | Karussell |
+| So 10.01. | [Liked Meditations? Read these next](2027-01-10-after-meditations/) | Karussell, abends |
 | Di 12.01. | [20 Marketing Traps, 20 Books](2027-01-12-20-marketing-traps/) | Karussell, früh, automatisch |
+| Di 12.01. | [Reading Ladders, Part 5](2027-01-12-reading-ladders-5/) | Karussell |
+| Mi 13.01. | [The shelf of a first-time manager](2027-01-13-first-time-manager-shelf/) | Karussell, abends |
+| Do 14.01. | [How They Really Work: 14 More Companies](2027-01-14-inside-the-companies-3/) | Karussell |
+| Fr 15.01. | [Science books that read like novels](2027-01-15-science-like-novels/) | Karussell, abends |
 
 Hinweise:
 - Dieses Repo ist öffentlich. Hier stehen nur der Plan, der Ablauf und Regeln für neue Posts. Entscheidungen, Tests und Auswertungen zum Plan liegen nicht hier, Quellenzeilen in den Ordnern nennen nur Werkzeuge. `tools/intern.py` prüft das vor jedem Push.
@@ -219,8 +219,14 @@ Hinweise:
 - Drei Slots am Tag seit 23.11.2026: früh automatisch ohne Musik (`queue/`, `tools/publish.py`), mittags bis 13 Uhr und abends ab 18 Uhr von Hand mit Musik. Feste Uhrzeit des Früh-Slots je Wochentag: Mo 08:10, Di 07:45, Mi 08:25, Do 07:35, Fr 07:55, Sa 08:40, So 09:05. Den Workflow `Publish` startet seit 13.12.2026 eine geplante Funktion der Website eine Minute nach dem Slot, GitHub holt um 13:07 nach. Neue Früh-Posts: `tools/plan_add.py` mit Slot `frueh`, dann `tools/queue_plan.py --slot frueh --apply`.
 - Mehrere Posts am Tag fügt `tools/plan_add.py` ein. `tools/plan_insert.py` kennt nur einen Post pro Tag, rückt alles nach und verliert „abends“ in der Tabelle.
 - Fest bleiben Gift Guide (05.12.), Jahresende (30.12. bis 01.01.) und die Buchkampagne (04., 06., 08.01.).
+- Vom 04.01. bis 17.01.2027 höchstens zwei Posts am Tag: früh automatisch und einer von Hand. An den Kampagnentagen ist der Kampagnenpost der von Hand.
+- Vom 04.01. bis 31.01.2027 steht im README jedes Posts von Hand „Musik: ja“ oder „Musik: nein“. Bei „ja“ beim Posten den Titel dahinter schreiben.
 
 Regeln für neue Posts:
 - Höchstens drei Hashtags je Post, Standard `#bookstagram #bookrecommendations #books` (seit 18.11.2026). Story-Karussells behalten ihre ersten drei. Gepostete Posts bleiben, wie sie sind.
 - Ich-Aussagen in Captions nur, wenn sie wahr und belegt sind. Nichts erfinden, keine Geschichten über Thomas ohne Quelle.
 - Bis zur Auswertung am 25.12.2026 kommt kein neues Karussell zu Kindern oder Elternzeit in den Plan. Listen mit gemischten Empfängern sind nicht betroffen.
+- Jeder Post nennt eine Berufsgruppe oder ein klares Ziel der Leser (vorankommen, klüger wirken, besser lesen). Rund ein Viertel der Posts bleibt für neue Ideen ohne diese Vorgabe.
+- Jeder Post ist zum Nachschlagen gebaut: viele Bücher, jedes mit einem sofort nutzbaren Satz.
+- Nüchterner Ton, keine Alltagsszene als Aufhänger. Familie, Selbstpflege und Geld nur als Ergänzung.
+- Fortsetzungen einer Reihe sind normale Posts, keine Plätze für die stärksten Themen.

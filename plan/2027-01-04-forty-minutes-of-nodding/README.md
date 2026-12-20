@@ -1,5 +1,7 @@
 # Mo 04.01. · Forty minutes of nodding
 
+Musik: ja (Titel beim Posten hier eintragen).
+
 Karussell, 10 Slides. Beim Hochladen 4:5 wählen.
 
 Buchkampagne, Vorschlag zum Kampagnenstart. Termin nach dem Buchplan verschieben.

@@ -1,5 +1,7 @@
 # Do 07.01. · Books for people who read one book a year
 
+Musik: nein.
+
 Abend-Slot. Karussell, 9 Slides. Beim Hochladen 4:5 wählen.
 
 ## Caption

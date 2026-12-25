@@ -204,13 +204,35 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Fr 08.01. | [20 Side Project Problems, 20 Books](2027-01-08-20-side-project-problems/) | Karussell, früh, automatisch |
 | Fr 08.01. | [$300 billion to over $3 trillion](2027-01-08-learn-it-all/) | Karussell |
 | Sa 09.01. | [10 Books in 10 Words, Part 4](2027-01-09-10-books-10-words-4/) | Karussell |
-| Sa 09.01. | [Afraid to Ask? 20 Questions, Part 2](2027-01-09-afraid-to-ask-2/) | Karussell |
+| Sa 09.01. | [20 MBA Courses, 20 Books](2027-01-09-20-mba-courses/) | Karussell, früh, automatisch |
+| So 10.01. | [20 Agency Problems, 20 Books](2027-01-10-20-agency-problems/) | Karussell, früh, automatisch |
 | So 10.01. | [Liked Meditations? Read these next](2027-01-10-after-meditations/) | Karussell, abends |
+| Mo 11.01. | [15 Talent Myths, 15 Books That Disagree](2027-01-11-15-talent-myths/) | Karussell, früh, automatisch |
+| Mo 11.01. | [Afraid to Ask? 20 Questions, Part 2](2027-01-11-afraid-to-ask-2/) | Karussell |
 | Di 12.01. | [20 Marketing Traps, 20 Books](2027-01-12-20-marketing-traps/) | Karussell, früh, automatisch |
 | Di 12.01. | [Reading Ladders, Part 5](2027-01-12-reading-ladders-5/) | Karussell |
+| Mi 13.01. | [20 Jobs From the Inside, 20 Books](2027-01-13-20-jobs-from-the-inside/) | Karussell, früh, automatisch |
 | Mi 13.01. | [The shelf of a first-time manager](2027-01-13-first-time-manager-shelf/) | Karussell, abends |
+| Do 14.01. | [20 Social Media Problems, 20 Books](2027-01-14-20-social-media-problems/) | Karussell, früh, automatisch |
 | Do 14.01. | [How They Really Work: 14 More Companies](2027-01-14-inside-the-companies-3/) | Karussell |
+| Fr 15.01. | [15 Startup Myths, 15 Books](2027-01-15-15-startup-myths/) | Karussell, früh, automatisch |
 | Fr 15.01. | [Science books that read like novels](2027-01-15-science-like-novels/) | Karussell, abends |
+| Sa 16.01. | [20 Project Manager Problems, 20 Books](2027-01-16-20-project-manager-problems/) | Karussell, früh, automatisch |
+| So 17.01. | [20 Authors. Start With This Book](2027-01-17-where-to-start-20-authors/) | Karussell, früh, automatisch |
+| Mo 18.01. | [20 Customer Service Problems, 20 Books](2027-01-18-20-customer-service-problems/) | Karussell, früh, automatisch |
+| Di 19.01. | [15 AI Myths, 15 Books](2027-01-19-15-ai-myths/) | Karussell, früh, automatisch |
+| Mi 20.01. | [20 Tech Lead Problems, 20 Books](2027-01-20-20-tech-lead-problems/) | Karussell, früh, automatisch |
+| Do 21.01. | [13 Weeks, 13 Books: A Course in Clear Thinking](2027-01-21-13-weeks-clear-thinking/) | Karussell, früh, automatisch |
+| Fr 22.01. | [20 Networking Problems, 20 Books](2027-01-22-20-networking-problems/) | Karussell, früh, automatisch |
+| Sa 23.01. | [15 Sales Myths, 15 Books That Disagree](2027-01-23-15-sales-myths/) | Karussell, früh, automatisch |
+| So 24.01. | [20 Workshop Problems, 20 Books](2027-01-24-20-workshop-problems/) | Karussell, früh, automatisch |
+| Mo 25.01. | [Before You Join a Company: 15 Warning Signs, 15 Books](2027-01-25-15-warning-signs-before-you-join/) | Karussell, früh, automatisch |
+| Di 26.01. | [20 Innovation Problems, 20 Books](2027-01-26-20-innovation-problems/) | Karussell, früh, automatisch |
+| Mi 27.01. | [20 Studies Worth Quoting, 20 Books](2027-01-27-20-studies-worth-quoting/) | Karussell, früh, automatisch |
+| Do 28.01. | [20 Phrases Your Boss Got From a Book](2027-01-28-20-phrases-your-boss-read/) | Karussell, früh, automatisch |
+| Fr 29.01. | [25 Sentences Every Marketer Should Read](2027-01-29-25-sentences-marketing/) | Karussell, früh, automatisch |
+| Sa 30.01. | [20 Operations Problems, 20 Books](2027-01-30-20-operations-problems/) | Karussell, früh, automatisch |
+| So 31.01. | [Reading Ladders, Part 6](2027-01-31-reading-ladders-6/) | Karussell, früh, automatisch |
 
 Hinweise:
 - Dieses Repo ist öffentlich. Hier stehen nur der Plan, der Ablauf und Regeln für neue Posts. Entscheidungen, Tests und Auswertungen zum Plan liegen nicht hier, Quellenzeilen in den Ordnern nennen nur Werkzeuge. `tools/intern.py` prüft das vor jedem Push.

@@ -218,9 +218,14 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Fr 15.01. | [15 Startup Myths, 15 Books](2027-01-15-15-startup-myths/) | Karussell, früh, automatisch |
 | Fr 15.01. | [Science books that read like novels](2027-01-15-science-like-novels/) | Karussell, abends |
 | Sa 16.01. | [20 Project Manager Problems, 20 Books](2027-01-16-20-project-manager-problems/) | Karussell, früh, automatisch |
+| Sa 16.01. | [13 Books for a Book Club at Work, One Question Each](2027-01-16-book-club-at-work/) | Karussell, abends |
+| So 17.01. | [20 Business Coach Problems, 20 Books](2027-01-17-20-business-coach-problems/) | Karussell, abends |
 | So 17.01. | [20 Authors. Start With This Book](2027-01-17-where-to-start-20-authors/) | Karussell, früh, automatisch |
 | Mo 18.01. | [20 Customer Service Problems, 20 Books](2027-01-18-20-customer-service-problems/) | Karussell, früh, automatisch |
+| Mo 18.01. | [25 Sentences About Decisions](2027-01-18-25-sentences-decisions/) | Karussell, abends |
 | Di 19.01. | [15 AI Myths, 15 Books](2027-01-19-15-ai-myths/) | Karussell, früh, automatisch |
+| Di 19.01. | [20 Brand Problems, 20 Books](2027-01-19-20-brand-problems/) | Karussell, abends |
+| Mi 20.01. | [20 Questions for Your Next Meeting, 20 Books](2027-01-20-20-questions-for-your-next-meeting/) | Karussell, abends |
 | Mi 20.01. | [20 Tech Lead Problems, 20 Books](2027-01-20-20-tech-lead-problems/) | Karussell, früh, automatisch |
 | Do 21.01. | [13 Weeks, 13 Books: A Course in Clear Thinking](2027-01-21-13-weeks-clear-thinking/) | Karussell, früh, automatisch |
 | Fr 22.01. | [20 Networking Problems, 20 Books](2027-01-22-20-networking-problems/) | Karussell, früh, automatisch |

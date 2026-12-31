@@ -199,8 +199,8 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Di 05.01. | [Books that sound boring. They aren't, Part 3](2027-01-05-sound-boring-arent-3/) | Karussell, abends |
 | Mi 06.01. | [107 questions an hour](2027-01-06-107-questions/) | Karussell |
 | Mi 06.01. | [Spies. Soldiers. Negotiators. What they know about your job](2027-01-06-spies-soldiers-work/) | Karussell, früh, automatisch |
-| Do 07.01. | [20 Strategy Problems, 20 Books](2027-01-07-20-strategy-problems/) | Karussell, früh, automatisch |
 | Do 07.01. | [Books for people who read one book a year](2027-01-07-one-book-a-year/) | Karussell, abends |
+| Do 07.01. | [“Strategy is for CEOs.” Seven books that disagree](2027-01-07-strategy-is-for-ceos/) | Karussell, früh, automatisch |
 | Fr 08.01. | [20 Side Project Problems, 20 Books](2027-01-08-20-side-project-problems/) | Karussell, früh, automatisch |
 | Fr 08.01. | [$300 billion to over $3 trillion](2027-01-08-learn-it-all/) | Karussell |
 | Sa 09.01. | [10 Books in 10 Words, Part 4](2027-01-09-10-books-10-words-4/) | Karussell |
@@ -213,12 +213,12 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Di 12.01. | [Reading Ladders, Part 5](2027-01-12-reading-ladders-5/) | Karussell |
 | Mi 13.01. | [20 Jobs From the Inside, 20 Books](2027-01-13-20-jobs-from-the-inside/) | Karussell, früh, automatisch |
 | Mi 13.01. | [The shelf of a first-time manager](2027-01-13-first-time-manager-shelf/) | Karussell, abends |
-| Do 14.01. | [20 Social Media Problems, 20 Books](2027-01-14-20-social-media-problems/) | Karussell, früh, automatisch |
 | Do 14.01. | [How They Really Work: 14 More Companies](2027-01-14-inside-the-companies-3/) | Karussell |
+| Do 14.01. | [“Social media is a waste of time.” Seven books that disagree](2027-01-14-social-media-waste-of-time/) | Karussell, früh, automatisch |
 | Fr 15.01. | [15 Startup Myths, 15 Books](2027-01-15-15-startup-myths/) | Karussell, früh, automatisch |
 | Fr 15.01. | [Science books that read like novels](2027-01-15-science-like-novels/) | Karussell, abends |
-| Sa 16.01. | [20 Project Manager Problems, 20 Books](2027-01-16-20-project-manager-problems/) | Karussell, früh, automatisch |
 | Sa 16.01. | [13 Books for a Book Club at Work, One Question Each](2027-01-16-book-club-at-work/) | Karussell, abends |
+| Sa 16.01. | [“Project managers just move tickets.” Seven books that disagree](2027-01-16-project-managers-move-tickets/) | Karussell, früh, automatisch |
 | So 17.01. | [20 Business Coach Problems, 20 Books](2027-01-17-20-business-coach-problems/) | Karussell, abends |
 | So 17.01. | [20 Authors. Start With This Book](2027-01-17-where-to-start-20-authors/) | Karussell, früh, automatisch |
 | Mo 18.01. | [20 Customer Service Problems, 20 Books](2027-01-18-20-customer-service-problems/) | Karussell, früh, automatisch |
@@ -228,9 +228,9 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Mi 20.01. | [20 Questions for Your Next Meeting, 20 Books](2027-01-20-20-questions-for-your-next-meeting/) | Karussell, abends |
 | Mi 20.01. | [20 Tech Lead Problems, 20 Books](2027-01-20-20-tech-lead-problems/) | Karussell, früh, automatisch |
 | Do 21.01. | [13 Weeks, 13 Books: A Course in Clear Thinking](2027-01-21-13-weeks-clear-thinking/) | Karussell, früh, automatisch |
-| Fr 22.01. | [20 Networking Problems, 20 Books](2027-01-22-20-networking-problems/) | Karussell, früh, automatisch |
+| Fr 22.01. | [“Networking is fake.” Seven books that disagree](2027-01-22-networking-is-fake/) | Karussell, früh, automatisch |
 | Sa 23.01. | [15 Sales Myths, 15 Books That Disagree](2027-01-23-15-sales-myths/) | Karussell, früh, automatisch |
-| So 24.01. | [20 Workshop Problems, 20 Books](2027-01-24-20-workshop-problems/) | Karussell, früh, automatisch |
+| So 24.01. | [“Workshops are just sticky notes.” Seven books that disagree](2027-01-24-workshops-just-sticky-notes/) | Karussell, früh, automatisch |
 | Mo 25.01. | [Before You Join a Company: 15 Warning Signs, 15 Books](2027-01-25-15-warning-signs-before-you-join/) | Karussell, früh, automatisch |
 | Di 26.01. | [20 Innovation Problems, 20 Books](2027-01-26-20-innovation-problems/) | Karussell, früh, automatisch |
 | Mi 27.01. | [20 Studies Worth Quoting, 20 Books](2027-01-27-20-studies-worth-quoting/) | Karussell, früh, automatisch |

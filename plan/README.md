@@ -228,6 +228,7 @@ Bis zu drei Posts pro Tag. Jeder Ordner enthält die Bilder in Reihenfolge und `
 | Mi 20.01. | [20 Questions for Your Next Meeting, 20 Books](2027-01-20-20-questions-for-your-next-meeting/) | Karussell, abends |
 | Mi 20.01. | [20 Tech Lead Problems, 20 Books](2027-01-20-20-tech-lead-problems/) | Karussell, früh, automatisch |
 | Do 21.01. | [13 Weeks, 13 Books: A Course in Clear Thinking](2027-01-21-13-weeks-clear-thinking/) | Karussell, früh, automatisch |
+| Do 21.01. | [Liked Mindset? Read these next](2027-01-21-after-mindset/) | Karussell, abends |
 | Fr 22.01. | [“Networking is fake.” Seven books that disagree](2027-01-22-networking-is-fake/) | Karussell, früh, automatisch |
 | Sa 23.01. | [15 Sales Myths, 15 Books That Disagree](2027-01-23-15-sales-myths/) | Karussell, früh, automatisch |
 | So 24.01. | [“Workshops are just sticky notes.” Seven books that disagree](2027-01-24-workshops-just-sticky-notes/) | Karussell, früh, automatisch |

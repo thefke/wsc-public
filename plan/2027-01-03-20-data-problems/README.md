@@ -22,7 +22,7 @@ Send this to the analyst whose right answers go unheard.
 
 Which number is your problem right now?
 
-Books from this post: link in bio.
+500+ problems, one book each, in one file: link in bio.
 
 #bookstagram #bookrecommendations #books
 ```

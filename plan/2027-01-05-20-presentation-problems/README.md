@@ -21,7 +21,7 @@ Send this to the friend with a big talk coming up.
 
 Which number are you stuck on?
 
-Books from this post: link in bio.
+500+ problems, one book each, in one file: link in bio.
 
 #bookstagram #bookrecommendations #books
 ```

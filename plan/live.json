@@ -1,7 +1,13 @@
 {
- "stand": "2027-01-02T07:50:54Z",
+ "stand": "2027-01-02T15:29:45Z",
  "konto": "thefke",
  "posts": [
+  {
+   "slug": "train-your-mind",
+   "media_id": "18153442084563182",
+   "posted_at": "2027-01-02T11:00:06Z",
+   "permalink": "https://www.instagram.com/p/DhsODgGDpSd/"
+  },
   {
    "slug": "inside-the-teams",
    "media_id": "17923711896559660",
@@ -1066,6 +1072,12 @@
   }
  ],
  "ohne_plan": [
+  {
+   "media_id": "18143420518643357",
+   "posted_at": "2027-01-02T12:11:22Z",
+   "permalink": "https://www.instagram.com/reel/DhsWJsjTC2N/",
+   "caption": "5 books I'd read in January if I wanted to stay useful next "
+  },
   {
    "media_id": "17923058238261571",
    "posted_at": "2027-01-02T07:21:25Z",
